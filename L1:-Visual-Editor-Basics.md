@@ -11,3 +11,5 @@ Make a basic edit to a page element/component. Mouseover the page and you'll not
 # Step 3
 Add some custom code by clicking the Code button next to Configuration. JavaScript will be delivered as if you have entered it in the console of your browser (simply add script tags, of course!). It can be helpful to do this as a first step to make sure your code is sound. You can also add CSS. Auto-generated QA links will be available at the end of the test setup so you can check the delivery in a production environment. More information on adding custom code is [here](https://marketing.adobe.com/resources/help/en_US/target/target/c_vec_code_editor.html).  
 
+# Step 4
+Once you are satisfied move through the Target stage as well as Goals & Settings and you will have a saved Activity in an inactive state. Nothing is live at this point. You will have access to QA links which take you back to the page(s) of the site on which you created your experiences. More information [here](https://marketing.adobe.com/resources/help/en_US/target/target/t_experience_preview.html).
