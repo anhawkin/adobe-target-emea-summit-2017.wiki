@@ -1,0 +1,7 @@
+## Level : Intermediate
+
+# Step 1
+You can collect data directly into the visitor profile and it will persist across sessions until updated. As a visitor traverses your site or application you can collect data about the things they have interacted with, selected, and (hopefully) purchased. Setting up Target to collect this data is reasonably simple but will require a little forethought. This task is made easier if you have a tag management solution but you can do this at source as well. [Here](https://marketing.adobe.com/resources/help/en_US/target/ov/c_pass_parameters_to_global_mbox.html) is a good general guide. Remember that any parameter you pass to Target prefixed with `profile.` is stored in the visitor profile. You can find this in the Visitor Profile list as it was named in the parameter. For example, `profile.homeCity` would show up as homeCity. 
+
+# Step 2
+In this example we are not only going to use these profile values to create audiences and target visitors with relevant content. We are also going to use the values themselves to create dynamic content. Done well this can make a significant contribution to your content creation process. Profile parameters as well as profile scripts can both be used in offer content. Simply write `${profile.[profileName]}` or `${user.[profileName]}` into an offer. More information can be found [here](https://marketing.adobe.com/resources/help/en_US/target/target/r_passing-profile-attributes-to-the-html-offer.html).   
