@@ -8,5 +8,6 @@ In the Target UI go to Audiences > Profile Scripts and create a script. Each scr
 `if (page.param('city')) return page.param('city');`  
 
 # Step 3
+Create an Audience with this data value by selecting Visitor Profile from the drop-down menu of options when you add rules to your [audience](https://marketing.adobe.com/resources/help/en_US/target/target/c_target_rules.html). All profile scripts begin with user.
 
  
