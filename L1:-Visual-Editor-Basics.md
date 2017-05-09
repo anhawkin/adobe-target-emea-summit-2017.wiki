@@ -8,5 +8,6 @@ Create an activity using the visual editor and click the configuration gear whee
 # Step 2
 Make a basic edit to a page element/component. Mouseover the page and you'll notice the blue frame updates with the name of the element. When you have the one you wish edit click it. The first thing to notice is that you do not have to settle on this element. If you click Expand Selection the parent element will be selected - one level up the DOM tree. Many options are now available to assist you creating and editing content. For details on these options go [here](https://marketing.adobe.com/resources/help/en_US/target/target/r_viztarget_options.html).
 
-   
+# Step 3
+Add some custom code by clicking the Code button next to Configuration. JavaScript will be delivered as if you have entered it in the console of your browser (simply add script tags, of course!). It can be helpful to do this as the first step to make sure your code is sound. You can also add CSS. Auto-generated QA links will be available at the end of the test setup so you can check the delivery in a production environment. More information on adding custom code is [here](https://marketing.adobe.com/resources/help/en_US/target/target/c_vec_code_editor.html).  
 
