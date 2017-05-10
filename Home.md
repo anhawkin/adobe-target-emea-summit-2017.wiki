@@ -1,1 +1,15 @@
-Welcome to the adobe-target-emea-summit-2017 wiki!
+# Welcome to TL19 - Optimizing your mobile apps
+
+## Presenters
+
+Andrew Hawkins
+
+Chris Akhurst
+
+## Introduction 
+
+This wiki has been put together to provide supporting documentation to the Adobe Target Hacks & Tips shown at the Adobe Summit 2017.
+
+As discussed in the session, personalisation should be progressive, and this content has been designed in in a progressively more complex format.  Before you begin, identify your level and set your expectations. This will help you navigate this content effectively.
+
+ 
