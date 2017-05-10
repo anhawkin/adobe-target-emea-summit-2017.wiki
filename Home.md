@@ -1,4 +1,4 @@
-# Welcome to TL19 - Optimizing your mobile apps
+# Welcome to Top Optimisation Hacks & Tricks - Summit 2017
 
 ## Presenters
 
