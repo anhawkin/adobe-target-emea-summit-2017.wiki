@@ -1,9 +1,21 @@
 ## Level : Basic
 
-# Step 1
-Create a mobile viewport in order to create and edit content in a responsive website. Open your [Marketing Cloud](http://marketing.adobe.com/) and navigate to Target. Go to Setup > Preferences and find Mobile Viewport Configuration. Add a new configuration. You can get the values by using the device toolbar in Chrome. More information is available [here](https://marketing.adobe.com/resources/help/en_US/target/target/t_mobile_viewport_configuration.html).
+# Step 1 - Mobile Viewports
+Create a mobile viewport in order to create and edit content in a responsive website. Open your [Marketing Cloud](http://marketing.adobe.com/) and navigate to Target. Go to Setup > Preferences and find Mobile Viewport Configuration.
 
-Create an activity using the visual editor and click the configuration gear wheel. Choose Add Mobile Viewports. For more information go [here](https://marketing.adobe.com/resources/help/en_US/target/target/c_mobile_viewports.html).
+<img src="http://adobe-uk.businesscatalyst.com/summit/wiki/viewport-1.png" width="400">
+
+Add a new configuration. You can get the values by using the device toolbar in Chrome. More information is available [here](https://marketing.adobe.com/resources/help/en_US/target/target/t_mobile_viewport_configuration.html).
+
+<img src="http://adobe-uk.businesscatalyst.com/summit/wiki/viewport-2.png" width="400">
+
+Create an activity using the visual editor and click the configuration gear wheel.
+
+<img src="http://adobe-uk.businesscatalyst.com/summit/wiki/viewport-3.png" width="400">
+
+Choose "Add Mobile Viewports". For more information go [here](https://marketing.adobe.com/resources/help/en_US/target/target/c_mobile_viewports.html).
+
+<img src="http://adobe-uk.businesscatalyst.com/summit/wiki/viewport-4.png" width="400">
 
 # Step 2
 Make a basic edit to a page element/component. Mouseover the page and you'll notice the blue frame updates with the name of the element. When you have the one you wish edit click it. The first thing to notice is that you do not have to settle on this element. If you click Expand Selection the parent element will be selected - one level up the DOM tree. Many options are now available to assist you creating and editing content. For details on these options go [here](https://marketing.adobe.com/resources/help/en_US/target/target/r_viztarget_options.html).
