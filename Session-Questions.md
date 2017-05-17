@@ -5,5 +5,5 @@ Not automatically. If you did do this at any point only new entrants would be af
 ## If I have segments in Adobe Campaign can I use them in Target?
 We recommend you utilise the profiles and audiences [features](https://marketing.adobe.com/resources/help/en_US/mcloud/audience_library.html) to do this at the segment level. That way you have a common ID (MCVID) and therefore keep control of when someone qualifies (or not) for a segment.
 You might consider profile [update](https://www.adobe.io/apis/marketingcloud/target/docs/reference/profiles/profile-update.html) for Target only which was shown during the session.
-
- 
+## Are you able to add dynamic content to JS import from a CMS?
+When you pull content from a CMS in Target offer you will create a 'remote' [offer](https://marketing.adobe.com/resources/help/en_US/target/target/c_about-remote-offers.html). The content from that location will be delivered as the offer and there is no chance to parse it before it renders. The only option would be to make an AJAX-type request in a custom HTML offer, handle the response, and dynamically inject your values.
