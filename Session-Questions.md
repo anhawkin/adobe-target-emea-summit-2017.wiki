@@ -16,5 +16,5 @@ Although you specify which method you want to work with for each activity you ca
 Things to watch for:
 * An undefined variable to referenced
 * An invalid value is referenced. This is often caused by referencing URL values and other user-inputted data without proper validation
-* Too many JavaScript instructions are used. Target has limit of 2,000 JavaScript instructions per script, but this cannot simply be calculated by manually reading the JavaScript. For example, Rhino treats all function calls and "new" calls as 100 instructions. Also, the size of any entry data, such as URL values, can impact the instructions count.
+* Too many JavaScript instructions are used. Target has limit of 2,000 JavaScript instructions per script, but this cannot simply be calculated by manually reading the JavaScript. For example, Rhino treats all function calls and "new" calls as 100 instructions. Also, the size of any entry data, such as URL values, can impact the instructions count.  
 Some best practice and guidelines are detailed [here](https://marketing.adobe.com/resources/help/en_US/target/target/c_script_profile_attributes.html). 
