@@ -12,3 +12,9 @@ Yes. Use an Experience Targeting (XT) Activity and create differentiated content
 ## Are you able to make dynamic code changes in the form editor and what are the benefits of visual vs form?
 Yes. Code created in the form editor works in exactly the same way with respect to dynamic content. 
 Although you specify which method you want to work with for each activity you can have a mix across all your activities so you shouldn't feel you have to choose one method and stick with it. One useful feature of using Custom Code in visual is that you can specify whether your code goes into the head or the body. With form editor it is always delivered into the head. This is an edge case but can have an impact if you want to send in new HTML elements and reference them.    
+## Are there limitations regarding what you can capture in Profile Scripts?
+Things to watch for:
+* An undefined variable to referenced
+* An invalid value is referenced. This is often caused by referencing URL values and other user-inputted data without proper validation
+* Too many JavaScript instructions are used. Target has limit of 2,000 JavaScript instructions per script, but this cannot simply be calculated by manually reading the JavaScript. For example, Rhino treats all function calls and "new" calls as 100 instructions. Also, the size of any entry data, such as URL values, can impact the instructions count.
+Some best practice and guidelines are detailed [here](https://marketing.adobe.com/resources/help/en_US/target/target/c_script_profile_attributes.html). 
